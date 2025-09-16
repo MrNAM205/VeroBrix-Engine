@@ -402,6 +402,40 @@ def run_commercial_lien_workflow():
     else:
         narrator.say("Failed to generate the document.")
 
+def run_payment_coupon_endorsement_workflow():
+    narrator.say("Starting Payment Coupon Endorsement workflow.")
+
+    # Display the rationale and disclaimer
+    rationale = corpus_manager.get_corpus_text('payment_coupon_endorsement_overview.md')
+    print("\n--- Payment Coupon Endorsement Overview ---")
+    print(rationale)
+    print("---------------------
+")
+
+    proceed = get_user_input("Do you wish to proceed? (yes/no)")
+    if proceed.lower() != 'yes':
+        narrator.say("Aborting Payment Coupon Endorsement workflow.")
+        return
+
+    data = {
+        "your_name": get_user_input("Your full name:"),
+        "date": time.strftime("%Y-%m-%d"),
+        "current_date": time.strftime("%Y-%m-%d"), # For template
+        "bill_from": get_user_input("Who is the bill from (e.g., Utility Company Name):"),
+        "bill_amount": get_user_input("Bill amount (e.g., $123.45):"),
+        "account_number": get_user_input("Account Number:"),
+        "your_name_all_caps": get_user_input("Your name in ALL CAPS (for endorsement):")
+    }
+
+    narrator.say("Thank you. Generating Payment Coupon Endorsement Instructions.")
+    output_path = remedy_synthesizer.generate_document('payment_coupon_endorsement_instructions.txt.j2', data)
+
+    if output_path:
+        narrator.say(f"Instructions successfully generated and saved to {output_path}")
+        narrator.say("Remember, this practice is not recognized by mainstream financial systems.")
+    else:
+        narrator.say("Failed to generate the instructions.")
+
 def main_menu():
     while True:
         print("\n--- VeroBrix Engine Menu ---")
@@ -416,10 +450,11 @@ def main_menu():
         print("9. Workflow: Initiate Claim Against Official's Bond")
         print("10. Workflow: Create Debt Discharge Instrument")
         print("11. Workflow: File Commercial Lien")
-        print("12. Generate a General Affidavit of Fact")
-        print("13. Look up a Legal Term")
-        print("14. Exit")
-        choice = input("Enter your choice (1-14): ")
+        print("12. Workflow: Endorse Payment Coupon for Discharge")
+        print("13. Generate a General Affidavit of Fact")
+        print("14. Look up a Legal Term")
+        print("15. Exit")
+        choice = input("Enter your choice (1-15): ")
 
         if choice == '1':
             watch_dir_name = config_manager.get('engine.watch_directory', 'intake')
@@ -450,10 +485,12 @@ def main_menu():
         elif choice == '11':
             run_commercial_lien_workflow()
         elif choice == '12':
-            run_affidavit_of_fact_workflow()
+            run_payment_coupon_endorsement_workflow()
         elif choice == '13':
-            interactive_corpus_lookup()
+            run_affidavit_of_fact_workflow()
         elif choice == '14':
+            interactive_corpus_lookup()
+        elif choice == '15':
             narrator.say("Exiting VeroBrix Engine.")
             break
         else:

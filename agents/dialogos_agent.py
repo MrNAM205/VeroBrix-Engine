@@ -33,6 +33,18 @@ class DialogosAgent:
         if not self.constructive_trust_equitable_estoppel_overview:
             system_logger.warning("Constructive Trust/Equitable Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.")
 
+        self.judicial_notice_immunity_overview = corpus_manager.get_corpus_text('judicial_notice_immunity_overview.md')
+        if not self.judicial_notice_immunity_overview:
+            system_logger.warning("Judicial Notice/Immunity overview not loaded. Dialogos agent will have limited analysis on judicial authority.")
+
+        self.payment_coupon_endorsement_overview = corpus_manager.get_corpus_text('payment_coupon_endorsement_overview.md')
+        if not self.payment_coupon_endorsement_overview:
+            system_logger.warning("Payment Coupon Endorsement overview not loaded. Dialogos agent will have limited analysis on this topic.")
+
+        self.res_judicata_collateral_estoppel_overview = corpus_manager.get_corpus_text('res_judicata_collateral_estoppel_overview.md')
+        if not self.res_judicata_collateral_estoppel_overview:
+            system_logger.warning("Res Judicata/Collateral Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.")
+
     def _get_section_from_markdown(self, markdown_text, heading_pattern):
         match = re.search(heading_pattern + r'\n(.*?)(?=\n##|\Z)', markdown_text, re.DOTALL | re.IGNORECASE)
         if match:
@@ -101,6 +113,28 @@ class DialogosAgent:
                     log_provenance("Dialogos(Miller)", "ColorOfLawReference", 
                                    f"Text mentions Color of Law/Office. Miller's view on challenging authority: {snippet[:200]}...")
             
+            # Judicial Notice / Immunity integration
+            if self.judicial_notice_immunity_overview:
+                if "judicial notice" in text.lower():
+                    snippet = self._get_section_from_markdown(self.judicial_notice_immunity_overview, r'##.*Reinterpretation of "Judicial Notice"')
+                    log_provenance("Dialogos(Miller)", "JudicialNoticeReference", 
+                                   f"Text mentions judicial notice. Miller's view on judicial authority: {snippet[:200]}...")
+                if "judicial immunity" in text.lower():
+                    snippet = self._get_section_from_markdown(self.judicial_notice_immunity_overview, r'##.*Reinterpretation of "Judicial Immunity"')
+                    log_provenance("Dialogos(Miller)", "JudicialImmunityReference", 
+                                   f"Text mentions judicial immunity. Miller's view on judicial accountability: {snippet[:200]}...")
+
+            # Res Judicata / Collateral Estoppel integration
+            if self.res_judicata_collateral_estoppel_overview:
+                if "res judicata" in text.lower():
+                    snippet = self._get_section_from_markdown(self.res_judicata_collateral_estoppel_overview, r'##.*Reinterpretation of "Res Judicata"')
+                    log_provenance("Dialogos(Miller)", "ResJudicataReference", 
+                                   f"Text mentions res judicata. Overview: {snippet[:200]}...")
+                if "collateral estoppel" in text.lower():
+                    snippet = self._get_section_from_markdown(self.res_judicata_collateral_estoppel_overview, r'##.*Reinterpretation of "Collateral Estoppel"')
+                    log_provenance("Dialogos(Miller)", "CollateralEstoppelReference", 
+                                   f"Text mentions collateral estoppel. Overview: {snippet[:200]}...")
+
             info_war_words = ["disinformation", "narrative", "troll", "bot", "propaganda"]
             found_words = [word for word in info_war_words if word in text.lower()]
             if found_words:
@@ -115,19 +149,36 @@ class DialogosAgent:
 
     def get_straight_analysis(self, text):
         if self.david_straight_teachings:
-            if "strawman" in text.lower():
-                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*The "Strawman" Theory')
-                log_provenance("Dialogos(Straight)", "StrawmanTheoryReference", 
-                               f"Text references the 'strawman' theory. Straight's view: {snippet[:200]}...")
-            if "state national" in text.lower() or "american state national" in text.lower():
+            # Extracting specific sections from David Straight's teachings
+            if "american state national" in text.lower() or "state national" in text.lower():
                 snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*American State National Ideology')
                 log_provenance("Dialogos(Straight)", "StateNationalIdeology", 
                                f"Text references American State National ideology. Straight's view: {snippet[:200]}...")
+            if "strawman" in text.lower():
+                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*The "Strawman" and the UCC')
+                log_provenance("Dialogos(Straight)", "StrawmanTheoryReference", 
+                               f"Text references the 'strawman' theory. Straight's view: {snippet[:200]}...")
             if "right to travel" in text.lower():
-                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*Misinterpretation of the "Right to Travel"')
+                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*Driver\'s License/Title/Registration')
                 log_provenance("Dialogos(Straight)", "RightToTravelInterpretation", 
                                f"Text references the 'right to travel'. Straight's view: {snippet[:200]}...")
-        
+            if "cestui que vie" in text.lower() or "cqv trust" in text.lower():
+                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*Cestui Que Vie (CQV) Trust')
+                log_provenance("Dialogos(Straight)", "CestuiQueVieTrustReference", 
+                               f"Text references Cestui Que Vie Trust. Straight's view: {snippet[:200]}...")
+            if "gold and silver" in text.lower():
+                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*Gold and Silver')
+                log_provenance("Dialogos(Straight)", "GoldAndSilverReference", 
+                               f"Text references gold and silver. Straight's view: {snippet[:200]}...")
+            if "three signatures to jail" in text.lower():
+                snippet = self._get_section_from_markdown(self.david_straight_teachings, r'##.*Three Signatures to Jail')
+                log_provenance("Dialogos(Straight)", "ThreeSignaturesToJailReference", 
+                               f"Text references three signatures to jail. Straight's view: {snippet[:200]}...")
+            if "color of law" in text.lower() or "color of office" in text.lower():
+                snippet = self._get_section_from_markdown(self.color_of_law_overview, r'##.*Core Interpretation')
+                log_provenance("Dialogos(Straight)", "ColorOfLawReference", 
+                               f"Text mentions Color of Law/Office. Straight's view on challenging authority: {snippet[:200]}...")
+
         if self.common_law_vs_admiralty_overview:
             if "common law" in text.lower() and "admiralty" in text.lower():
                 snippet = self._get_section_from_markdown(self.common_law_vs_admiralty_overview, r'##.*The Core Distinction')
@@ -148,13 +199,6 @@ class DialogosAgent:
                 details = f"Found words related to jurisdiction and status (Straight - basic): {found_words}"
                 log_provenance("Dialogos(Straight)", "JurisdictionalIndicator", details)
 
-        # Color of Law integration
-        if self.color_of_law_overview:
-            if "color of law" in text.lower() or "color of office" in text.lower():
-                snippet = self._get_section_from_markdown(self.color_of_law_overview, r'##.*Core Interpretation')
-                log_provenance("Dialogos(Straight)", "ColorOfLawReference", 
-                               f"Text mentions Color of Law/Office. Straight's view on challenging authority: {snippet[:200]}...")
-
     def get_williams_analysis(self, text):
         if self.brandon_joe_williams_teachings:
             if "legal authorship" in text.lower() or "precise language" in text.lower():
@@ -169,6 +213,18 @@ class DialogosAgent:
                 snippet = self._get_section_from_markdown(self.brandon_joe_williams_teachings, r'##.*State National vs. U.S. Citizen')
                 log_provenance("Dialogos(Williams)", "StateNationalVsCitizen", 
                                f"Text discusses State National vs. U.S. Citizen. Williams' view: {snippet[:200]}...")
+            if "negotiable instrument" in text.lower() or "infinite money" in text.lower():
+                snippet = self._get_section_from_markdown(self.brandon_joe_williams_teachings, r'##.*Negotiable Instruments and "Infinite Money"')
+                log_provenance("Dialogos(Williams)", "NegotiableInstrumentReference", 
+                               f"Text mentions negotiable instruments/infinite money. Williams' view: {snippet[:200]}...")
+            if "agent vs. principal" in text.lower() or "all caps name" in text.lower():
+                snippet = self._get_section_from_markdown(self.brandon_joe_williams_teachings, r'##.*"Agent" vs. "Principal"')
+                log_provenance("Dialogos(Williams)", "AgentVsPrincipalReference", 
+                               f"Text discusses Agent vs. Principal. Williams' view: {snippet[:200]}...")
+            if "discovery" in text.lower() and "litigation" in text.lower():
+                snippet = self._get_section_from_markdown(self.brandon_joe_williams_teachings, r'##.*Litigation as the Only Path')
+                log_provenance("Dialogos(Williams)", "LitigationDiscoveryReference", 
+                               f"Text discusses litigation and discovery. Williams' view: {snippet[:200]}...")
         
         if self.common_law_vs_admiralty_overview:
             if "common law" in text.lower() and "admiralty" in text.lower():
@@ -200,6 +256,24 @@ class DialogosAgent:
                 snippet = self._get_section_from_markdown(self.constructive_trust_equitable_estoppel_overview, r'##.*Reinterpretation of "Equitable Estoppel"')
                 log_provenance("Dialogos(Williams)", "EquitableEstoppelReference", 
                                f"Text mentions equitable estoppel. Overview: {snippet[:200]}...")
+
+        # Payment Coupon Endorsement integration
+        if self.payment_coupon_endorsement_overview:
+            if "payment coupon" in text.lower() or "endorse" in text.lower() or "bill discharge" in text.lower():
+                snippet = self._get_section_from_markdown(self.payment_coupon_endorsement_overview, r'##.*Core Principle')
+                log_provenance("Dialogos(Williams)", "PaymentCouponEndorsementReference", 
+                               f"Text mentions payment coupon endorsement. Overview: {snippet[:200]}...")
+
+        # Res Judicata / Collateral Estoppel integration
+        if self.res_judicata_collateral_estoppel_overview:
+            if "res judicata" in text.lower():
+                snippet = self._get_section_from_markdown(self.res_judicata_collateral_estoppel_overview, r'##.*Reinterpretation of "Res Judicata"')
+                log_provenance("Dialogos(Williams)", "ResJudicataReference", 
+                               f"Text mentions res judicata. Overview: {snippet[:200]}...")
+            if "collateral estoppel" in text.lower():
+                snippet = self._get_section_from_markdown(self.res_judicata_collateral_estoppel_overview, r'##.*Reinterpretation of "Collateral Estoppel"')
+                log_provenance("Dialogos(Williams)", "CollateralEstoppelReference", 
+                               f"Text mentions collateral estoppel. Overview: {snippet[:200]}...")
 
 # Singleton instance
 dialogos_agent = DialogosAgent()

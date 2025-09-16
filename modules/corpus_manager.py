@@ -1,11 +1,11 @@
-
 import os
 import json
 from modules.logger import system_logger
 
 class CorpusManager:
     def __init__(self, corpus_dir='corpus'):
-        self.corpus_dir = os.path.abspath(corpus_dir)
+        # Ensure the path is relative to the application's root, not nested
+        self.corpus_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', corpus_dir))
         self.knowledge = {}
         self.load_corpus()
 
@@ -17,7 +17,7 @@ class CorpusManager:
                 if filename.endswith(".json"):
                     with open(path, 'r') as f:
                         self.knowledge[filename] = json.load(f)
-                elif filename.endswith(".txt"):
+                elif filename.endswith(".txt") or filename.endswith(".md"):
                     with open(path, 'r') as f:
                         self.knowledge[filename] = f.read()
             system_logger.info(f"Corpus loaded. Knowledge sources: {list(self.knowledge.keys())}")
@@ -33,4 +33,4 @@ class CorpusManager:
         return self.knowledge.get(corpus_name, "")
 
 # Singleton instance
-corpus_manager = CorpusManager(corpus_dir='verobrix_engine/corpus')
+corpus_manager = CorpusManager(corpus_dir='corpus')

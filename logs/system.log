@@ -770,3 +770,113 @@
 2025-09-15 20:13:55,171 - SystemLogger - INFO - Narrator: FRIDAY agent performing sentiment analysis.
 2025-09-15 20:13:55,184 - SystemLogger - INFO - Narrator: Full analysis of the transcript summary is complete. Check the provenance log for details.
 2025-09-15 20:59:30,210 - SystemLogger - INFO - Narrator: Exiting VeroBrix Engine.
+2025-09-16 16:22:21,776 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:22:21,776 - SystemLogger - ERROR - Failed to load corpus: [Errno 2] No such file or directory: '/home/mrnam205/Desktop/again/verobrix_engine/verobrix_engine/corpus'
+2025-09-16 16:22:22,692 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Carl Miller teachings not loaded. Dialogos agent will have limited Miller analysis.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Anelia Sutton teachings not loaded. Dialogos agent will have limited Sutton analysis.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - David Straight teachings not loaded. Dialogos agent will have limited Straight analysis.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Brandon Joe Williams teachings not loaded. Dialogos agent will have limited Williams analysis.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Common Law vs. Admiralty overview not loaded. Dialogos agent will have limited jurisdictional analysis.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Color of Law overview not loaded. Dialogos agent will have limited analysis on official authority.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Constructive Trust/Equitable Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Judicial Notice/Immunity overview not loaded. Dialogos agent will have limited analysis on judicial authority.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Payment Coupon Endorsement overview not loaded. Dialogos agent will have limited analysis on this topic.
+2025-09-16 16:22:22,716 - SystemLogger - WARNING - Res Judicata/Collateral Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.
+2025-09-16 16:22:22,719 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:22:22,719 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:22:22,946 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:22:22,946 - SystemLogger - ERROR - Failed to load corpus: [Errno 2] No such file or directory: '/home/mrnam205/Desktop/again/verobrix_engine/verobrix_engine/corpus'
+2025-09-16 16:22:23,854 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:22:23,876 - SystemLogger - WARNING - Carl Miller teachings not loaded. Dialogos agent will have limited Miller analysis.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Anelia Sutton teachings not loaded. Dialogos agent will have limited Sutton analysis.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - David Straight teachings not loaded. Dialogos agent will have limited Straight analysis.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Brandon Joe Williams teachings not loaded. Dialogos agent will have limited Williams analysis.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Common Law vs. Admiralty overview not loaded. Dialogos agent will have limited jurisdictional analysis.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Color of Law overview not loaded. Dialogos agent will have limited analysis on official authority.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Constructive Trust/Equitable Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Judicial Notice/Immunity overview not loaded. Dialogos agent will have limited analysis on judicial authority.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Payment Coupon Endorsement overview not loaded. Dialogos agent will have limited analysis on this topic.
+2025-09-16 16:22:23,877 - SystemLogger - WARNING - Res Judicata/Collateral Estoppel overview not loaded. Dialogos agent will have limited analysis on these concepts.
+2025-09-16 16:22:23,879 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:22:23,879 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:25:22,640 - SystemLogger - INFO - File uploaded: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1.pdf
+2025-09-16 16:25:22,640 - SystemLogger - INFO - Narrator: New document uploaded: modified (1).pdf
+2025-09-16 16:25:22,651 - SystemLogger - INFO - Narrator: PDF file detected. OCR for PDFs is not yet fully implemented.
+2025-09-16 16:30:00,333 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:30:00,333 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:30:01,432 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:30:01,459 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:30:01,459 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:30:25,493 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:30:25,494 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:30:26,550 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:30:26,580 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:30:26,581 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:30:37,301 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:30:37,302 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:30:38,239 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:30:38,330 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:30:38,330 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:30:40,232 - SystemLogger - INFO - File uploaded: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1.pdf
+2025-09-16 16:30:40,233 - SystemLogger - INFO - Narrator: New document uploaded: modified (1).pdf
+2025-09-16 16:30:40,243 - SystemLogger - INFO - Narrator: PDF file detected. OCR for PDFs is not yet fully implemented.
+2025-09-16 16:31:01,098 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:31:01,099 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:31:02,080 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:31:02,129 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:31:02,129 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:32:12,678 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:32:12,679 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:32:13,794 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:32:13,853 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:32:13,854 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:32:39,624 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:32:39,625 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:32:40,653 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:32:40,707 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:32:40,708 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:57:23,672 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:57:23,673 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'placeholder.json', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:57:24,677 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:57:24,734 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:57:24,734 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:57:24,960 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 16:57:24,961 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'placeholder.json', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 16:57:25,975 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 16:57:26,032 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 16:57:26,032 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 16:57:33,976 - SystemLogger - INFO - File uploaded: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1.pdf
+2025-09-16 16:57:33,977 - SystemLogger - INFO - Narrator: New document uploaded: modified (1).pdf
+2025-09-16 16:57:33,989 - SystemLogger - INFO - Narrator: PDF file detected. Extracting text.
+2025-09-16 16:57:34,071 - SystemLogger - INFO - Text extraction successful for PDF: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1.pdf
+2025-09-16 16:57:34,071 - SystemLogger - INFO - PDF text extraction successful for modified_1.pdf. Text length: 4527
+2025-09-16 16:57:34,071 - SystemLogger - INFO - Text contains remittance slip keywords.
+2025-09-16 16:57:34,072 - SystemLogger - INFO - Narrator: This appears to be a remittance slip.
+2025-09-16 16:59:01,095 - SystemLogger - INFO - File uploaded: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1-1.png
+2025-09-16 16:59:01,095 - SystemLogger - INFO - Narrator: New document uploaded: modified_1-1.png
+2025-09-16 16:59:01,105 - SystemLogger - INFO - Narrator: Image file detected. Performing OCR.
+2025-09-16 16:59:01,253 - SystemLogger - ERROR - Error during OCR for /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1-1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-09-16 16:59:01,254 - SystemLogger - INFO - Narrator: OCR failed for the uploaded image.
+2025-09-16 17:05:40,891 - SystemLogger - INFO - File uploaded: /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1-1.png
+2025-09-16 17:05:40,892 - SystemLogger - INFO - Narrator: New document uploaded: modified_1-1.png
+2025-09-16 17:05:44,604 - SystemLogger - INFO - Narrator: Image file detected. Performing OCR.
+2025-09-16 17:05:48,829 - SystemLogger - INFO - OCR successful for /home/mrnam205/Desktop/again/verobrix_engine/intake/modified_1-1.png
+2025-09-16 17:05:48,829 - SystemLogger - INFO - OCR successful for modified_1-1.png. Text length: 2557
+2025-09-16 17:05:48,829 - SystemLogger - INFO - Text contains remittance slip keywords.
+2025-09-16 17:05:48,829 - SystemLogger - INFO - Narrator: This appears to be a remittance slip.
+2025-09-16 17:08:28,962 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 17:08:28,963 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'placeholder.json', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 17:08:29,917 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 17:08:29,971 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 17:08:29,971 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 17:47:45,625 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 17:47:45,627 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'placeholder.json', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 17:47:46,795 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 17:47:46,811 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 17:47:46,811 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
+2025-09-16 17:48:18,608 - SystemLogger - INFO - Loading legal corpus...
+2025-09-16 17:48:18,609 - SystemLogger - INFO - Corpus loaded. Knowledge sources: ['bills_promissory_notes_debt_discharge.md', 'payment_coupon_endorsement_overview.md', 'placeholder.json', 'common_law_vs_admiralty_overview.md', 'color_of_law_overview.md', 'ucc_article_1.txt', 'irm_sample.txt', 'black_law_dictionary.json', 'judicial_notice_immunity_overview.md', 'anelia_sutton_teachings_structured.md', 'res_judicata_collateral_estoppel_overview.md', 'surety_and_bond_theory_overview.md', 'constructive_trust_equitable_estoppel_overview.md', 'conditional_acceptance_guide.md', 'david_straight_teachings_structured.md', 'affidavit_of_commercial_lien_overview.md', 'presentment_dishonor_overview.md', 'status_correction_overview.md', 'brandon_joe_williams_teachings_structured.md', 'carl_miller_teachings_structured.md', 'ucc_filings_for_status_overview.md', 'accepted_for_value_rationale.md']
+2025-09-16 17:48:19,567 - SystemLogger - INFO - spaCy model 'en_core_web_sm' loaded successfully.
+2025-09-16 17:48:19,584 - SystemLogger - INFO - Starting VeroBrix Web GUI.
+2025-09-16 17:48:19,584 - SystemLogger - INFO - Narrator: VeroBrix Web GUI Initialized.
